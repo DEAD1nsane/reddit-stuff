@@ -952,6 +952,7 @@ title+body+url (regex):
   - (?i)https?:\/\/[\w.-]+\.[a-z]{2,}(?:\/[\w\/-]*)?[?&](?:r|ref|referral|referal|refer|invite|invite_code|invited_by|aff|affiliate|affid|promo|promocode|referred_by_id|raf|signup|member|customer|friend|reward|earn|mid|uid|user|a|af|aid|pid|cid|sid|rid)(?:=|%3D)[A-Za-z0-9_%/-]+
   - (?i)https?:\/\/[\w.-]+\.[a-z]{2,}(?:\/[\w\/-]*)?#(?:ref|referral|referal|refer|invite|raf)(?:=|%3D)[A-Za-z0-9_%/-]+
   - (?i)\/(?:ref|referral|referal|refer|invite|aff|affiliate|promo|raf)\/[A-Za-z0-9_-]+
+  - (?i)\/(?:ref|referral|referal|refer|invite|aff|affiliate|promo|raf)\?(?:code|c|id|invite|aff|promo|ref)=[A-Za-z0-9_%/-]+
   - (?i)\/(?:welcome|signup|register|join|invite|friend)\/r\/[A-Za-z0-9_-]+
   - (?i)metawin\.us\/[a-f0-9]{8}
   - (?i)b[i1!l]nk[\s\-_\.]*b[e3][t7]\b
